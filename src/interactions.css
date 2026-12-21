@@ -1,0 +1,94 @@
+.actions { gap: 22px }
+.history, .context-link { font-weight: 550; font-size: 13px; min-height: 34px }
+.history { color: #43536c }
+.context-link { color: #1659dc; margin-top: 5px; gap: 7px }
+.context-link:hover, .preview:hover { text-decoration: underline; text-underline-offset: 3px }
+.context-link svg:last-child { margin-left: -4px }
+.summary { padding-block: 23px 14px }
+.steps li { color: #606e84 }
+.summary p { text-wrap: pretty }
+tbody tr { cursor: pointer; transition: background-color .16s }
+.position-button { text-align: left; justify-content: space-between; width: 100%; line-height: 1.45 }
+.position-button svg { color: #8091aa }
+tbody tr:hover, tbody tr:focus-within { background-color: #f5f9ff }
+tbody tr:hover .position-button { color: #1855cf }
+.modal-top { position: sticky; top: -1px; background: white; z-index: 2; padding-block: 12px; margin-bottom: 8px }
+.modal-inner { padding-top: 12px }
+.modal-top button { flex: none }
+dialog { max-height: 89dvh; overscroll-behavior: contain }
+.modal-inner .download { margin-top: 17px }
+.doc-title, .preview, .secondary, .position-name, .shipment summary span, .shipping-row { display: flex; align-items: center; gap: 9px }
+.doc-title { font-size: 16px; font-weight: 640 }
+.doc-title svg { color: var(--blue) }
+.export { padding-top: 20px; border-top: 1px solid var(--line) }
+.preview, .secondary { justify-content: center; text-decoration: none; color: #1656d3; font-weight: 570 }
+.preview { margin: 8px auto 16px; font-size: 13px; min-height: 36px; gap: 5px }
+.secondary { padding: 11px 8px; border-radius: 10px; background: #eaf2ff; margin-top: 14px; width: 100% }
+.secondary:hover { background: #dbe9ff; color: #1145ab }
+.modal-inner p { font-size: 14px; margin-top: 8px }
+.position-name { gap: 16px }
+.position-name h3 { font-size: 16px; line-height: 1.35; margin-top: 3px; font-weight: 630 }
+.position-name .fitting { display: block; width: 68px }
+.position-name small, .next-demo small, .shipment small { color: var(--muted); font-size: 13px }
+.position-name + dl { margin-top: 12px }
+.timeline { padding: 0; list-style: none }
+.timeline li { display: flex; gap: 14px; position: relative; padding-bottom: 22px }
+.timeline li:not(:last-child)::before { content: ''; position: absolute; top: 24px; bottom: 0; left: 11px; border-left: 2px solid #c4d9ff }
+.timeline li>span { flex: none; width: 24px; height: 24px; border-radius: 50%; color: #1c59d9; background: #e6efff; display: grid; place-items: center }
+.timeline li[aria-current] span { background: var(--blue); color: white }
+.timeline li[aria-current] strong { color: #1656d3 }
+.timeline strong { font-size: 15px; font-weight: 640 }
+.timeline p { margin-top: 4px }
+.next-demo { border-top: 1px solid var(--line); padding-top: 16px }
+.next-demo button { margin-top: 8px }
+.shipment { margin: 16px 0; border: 1px solid var(--line); border-radius: 12px }
+.shipment summary { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 3px 9px; padding: 14px; cursor: pointer; font-size: 14px; font-weight: 560 }
+.shipment summary::-webkit-details-marker { display: none }
+.shipment summary span svg { color: var(--blue) }
+.shipment[open] summary>svg { transform: rotate(180deg) }
+.shipment summary small { grid-column: 1/-1; font-weight: 430; margin-left: 26px }
+.shipping-row { padding: 12px 0; border-top: 1px solid var(--line); margin: 0 14px; justify-content: space-between; font-size: 13px }
+.shipping-row strong { white-space: nowrap; font-weight: 600 }
+@media (max-width: 850px) {
+  .position-button { font-weight: 550; color: #263653; min-height: 32px }
+  .position-button svg { width: 17px; height: 17px }
+}
+@media (max-width: 755px) {
+  .actions { gap: 9px }
+  .history { width: 36px; min-height: 35px; border: 1px solid #d9e1ed; border-radius: 9px; background: white }
+  .summary { padding-top: 18px }
+  .shipment summary { padding: 12px; font-size: 13px }
+  .context-link { min-height: 37px }
+}
+@media (max-width: 540px) {
+  .wrap { width: calc(100% - 24px) }
+  .page-title { margin-block: 19px 15px }
+  .summary { padding-bottom: 9px }
+  .summary p { font-size: 14px }
+  .actions { gap: 5px }
+  .copy { width: 27px }
+  .demo-button { padding-inline: 8px }
+  .history { width: 35px }
+  .search input::placeholder { font-size: 13px }
+  .shipment summary { gap: 3px 6px }
+  .shipment summary span { gap: 6px }
+  .shipment summary small { margin-left: 24px }
+  .search { gap: 6px; padding-inline: 9px }
+  .steps li { font-size: 12px }
+}
+@media (max-width: 400px) {
+  .demo-button svg:first-child { display: none }
+  .wrap { width: calc(100% - 20px) }
+  .shipment summary { font-size: 12px; padding: 10px 8px }
+  .modal-inner { padding: 18px 15px }
+  .steps li { font-size: 11px }
+}
+@media (max-width: 350px) {
+  .page-title .copy { width: 22px }
+  .demo-button { gap: 2px; padding-inline: 5px }
+  .filters button { font-size: 11px }
+  .history { width: 31px }
+  .shipment summary span svg { display: none }
+  .shipment summary small { margin-left: 0 }
+  .steps li { font-size: 10.7px }
+}

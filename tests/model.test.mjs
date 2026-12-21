@@ -20,14 +20,14 @@ test('Полученная заявка не содержит предложен
   const view = getOrderView('received')
   assert.equal(view.total, null)
   assert.equal(view.payment, null)
-  assert.ok(view.items.every(i => !i.supplierName && i.lineTotalKopecks === null && !i.shippingEta))
+  assert.ok(view.items.every((i) => !i.supplierName && i.lineTotalKopecks === null && !i.shippingEta))
 })
 
 test('Поступление оплаты не меняет состав предложения или этап обработки', () => {
   const ready = getOrderView('ready')
   assert.equal(ready.items.at(-1).status, 'unavailable')
   assert.equal(ready.payment, 'unpaid')
-  assert.deepEqual(getOrderView('paid'), {...ready, payment: 'paid'})
+  assert.deepEqual(getOrderView('paid'), { ...ready, payment: 'paid' })
   assert.equal(getOrderView('matching').items.at(-1).status, 'pending')
 })
 
